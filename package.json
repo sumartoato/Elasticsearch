@@ -1,0 +1,29 @@
+{
+  "name": "elasticsearch-nodejs-app",
+  "version": "1.0.0",
+  "description": "Aplikasi contoh CRUD & Full-Text Search menggunakan Node.js (Express) dan Elasticsearch",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node src/seed/seedData.js"
+  },
+  "keywords": [
+    "elasticsearch",
+    "nodejs",
+    "express",
+    "search-engine",
+    "full-text-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  }
+}
